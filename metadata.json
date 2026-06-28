@@ -1,0 +1,8 @@
+{
+  "name": "Uno Game Simulator",
+  "description": "A complex, responsive, and customizable Uno card game simulator against AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
